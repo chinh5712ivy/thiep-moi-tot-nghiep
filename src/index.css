@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Design tokens theo phong cách Tech & AI Milestone (AI Blue & White Light Mode) */
+@theme {
+  --color-canvas: #f4f8ff;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-line: #dbeafe;
+  --color-accent: #2563eb;
+
+  --font-sans: "Be Vietnam Pro", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-bounce-soft: bounce-soft 2.2s ease-in-out infinite;
+  --animate-equalizer: equalizer 1.1s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes bounce-soft {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(5px);
+    }
+  }
+
+  @keyframes equalizer {
+    0%,
+    100% {
+      transform: scaleY(0.32);
+    }
+    50% {
+      transform: scaleY(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    margin: 0;
+  }
+
+  ::selection {
+    background: rgba(37, 99, 235, 0.16);
+    color: #0f172a;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
