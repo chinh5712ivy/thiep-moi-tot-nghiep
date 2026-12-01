@@ -52,7 +52,7 @@ export const EVENT = {
     youtubeUrl: "https://youtu.be/488ceQWoGGw?si=segl8CpTbY6dW7dW",
     loop: true, // Luôn lặp lại khi hết bài
     autoplayOnLoad: true, // Tự phát ngay khi vào link (nếu trình duyệt cho phép)
-    volume: 20, // Điều chỉnh âm lượng tại đây (từ 0 đến 100)
+    volume: 10, // Điều chỉnh âm lượng tại đây (từ 0 đến 100)
   },
 };
 
